@@ -3,7 +3,7 @@
 
 package:
   name: r-mice
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 78012b00a4ea1d43dc1a9a71bf88c50ab27cd1534558e280e0d3130899587acb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
